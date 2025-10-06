@@ -15,6 +15,7 @@ My personal collection of [Dev Container Features](https://containers.dev/implem
 | ffmpeg       | `ffmpeg` binary                 |
 | flux-cd      | FluxCD `flux` binary            |
 | ipcalc       | `ipcalc` binary                 |
+| mise         | `mise` binary                   |
 | opentofu     | opentofu `tofu` binary          |
 | talosctl     | Talos Linux `talosctl` binary   |
 | tetragon-cli | Cilium Tetragon `tetra` binary  |
