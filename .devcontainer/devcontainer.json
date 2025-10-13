@@ -1,9 +1,9 @@
 {
-    "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:3-22",
     "features": {
         "ghcr.io/devcontainers/features/docker-in-docker:2": {}
     },
-    "onCreateCommand": "npm install -g npm@11.0.0",
+    "onCreateCommand": "npm install -g npm@11.6.1",
     "postCreateCommand": "npm install -g @devcontainers/cli",
     "hostRequirements": {
         "cpus": 4

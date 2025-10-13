@@ -1,0 +1,19 @@
+{
+    "name": "mise binary",
+    "id": "mise",
+    "version": "1.0.0",
+    "description": "The mise binary",
+    "options": {
+        "version": {
+            "type": "string",
+            "enum": [
+                "2025.10.2"
+            ],
+            "default": "2025.10.2",
+            "description": "Choose the version of mise you would like."
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils:2.5.4"
+    ]
+}
